@@ -1,4 +1,4 @@
-package com.bizcub.autoTp.mixin;
+package io.github.bizcub.autoTp.mixin;
 
 import com.mojang.datafixers.util.Pair;
 import net.minecraft.ChatFormatting;

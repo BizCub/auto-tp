@@ -1,6 +1,6 @@
 {
     "required": true,
-    "package": "com.bizcub.autoTp.mixin",
+    "package": "io.github.bizcub.autoTp.mixin",
     "injectors": {
         "defaultRequire": 1
     },

@@ -1,7 +1,7 @@
 //? forge {
-/*package com.bizcub.autoTp.platform;
+/*package io.github.bizcub.autoTp.platform;
 
-import com.bizcub.autoTp.Main;
+import io.github.bizcub.autoTp.Main;
 import net.minecraftforge.fml.common.Mod;
 
 @Mod(Main.MOD_ID)
