@@ -23,7 +23,7 @@ import java.time.Duration;
 @Mixin(LocateCommand.class)
 public class LocateCommandMixin {
 
-    @Inject(method = "showLocateResult*", at = @At("TAIL"))
+    @Inject(method = "showLocateResult(Lnet/minecraft/commands/CommandSourceStack;Lnet/minecraft/core/BlockPos;Lcom/mojang/datafixers/util/Pair;Ljava/lang/String;ZLjava/lang/String;Ljava/time/Duration;)I", at = @At("TAIL"))
     private static void tpPlayer(CommandSourceStack source, BlockPos sourcePos, Pair<BlockPos, ? extends Holder<?>> found, String successMessageKey, boolean includeY, String foundName, Duration taskDuration, CallbackInfoReturnable<Integer> cir) {
         if (source.getEntity() != null) {
             ServerPlayer player = source.getPlayer();

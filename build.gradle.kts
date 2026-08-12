@@ -19,7 +19,8 @@ multiloader {
             dependency = "net.fabricmc:fabric-loader:${getDep("fabric")}"
         )
         addDependency(
-            dependency = "net.fabricmc.fabric-api:fabric-api:${getDep("fabric-api")}"
+            dependency = "net.fabricmc.fabric-api:fabric-api:${getDep("fabric-api")}",
+            isPublishDepEnabled = true
         )
     }
 }
