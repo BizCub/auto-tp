@@ -46,9 +46,7 @@ public class LocateCommandMixin {
                     source.getPlayer().getDisplayName().getString(),
                     Component.literal("[" + sourcePos.toShortString() + "]").withStyle(style -> style
                             .withColor(ChatFormatting.GREEN)
-                            //~ if >=1.21.5 'ClickEvent(ClickEvent.Action.SUGGEST_COMMAND, ' -> 'ClickEvent.SuggestCommand('
                             .withClickEvent(new ClickEvent.SuggestCommand("/tp @s " + sourcePos.getX() + " " + sourcePos.getY() + " " + sourcePos.getZ()))
-                            //~ if >=1.21.5 'HoverEvent(HoverEvent.Action.SHOW_TEXT, ' -> 'HoverEvent.ShowText('
                             .withHoverEvent(new HoverEvent.ShowText(Component.translatable("chat.coordinates.tooltip")))
                     )
             ));
