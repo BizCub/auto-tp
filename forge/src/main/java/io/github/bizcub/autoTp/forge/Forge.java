@@ -1,4 +1,4 @@
-package io.github.bizcub.autoTp.platform;
+package io.github.bizcub.autoTp.forge;
 
 import io.github.bizcub.autoTp.Main;
 import net.minecraftforge.fml.common.Mod;
